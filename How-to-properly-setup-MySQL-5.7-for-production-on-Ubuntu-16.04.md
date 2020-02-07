@@ -6,12 +6,12 @@ Solution/Fix:
 MySQL is a popular open-source database management system for web and server applications. Many companies rely on it to power their websites and business systems.
 
 This guideline will explain how to properly install, configure, tune up MySQL 5.7 on Ubuntu 16.04.
-Step 1: Install MySQL
+> Step 1: Install MySQL
 
 Update package index on your server and install the package.
 
-sudo apt-get update
-sudo apt-get install mysql-server
+`sudo apt-get update`
+`sudo apt-get install mysql-server`
 
 When you’re prompted to create a root password, choose a secure one (or generate it). Make sure you remember it.
 Step 2: Secure MySQL
